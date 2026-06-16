@@ -1,9 +1,9 @@
 export default function WorkflowDiagram() {
   return (
     <svg width="90%" viewBox="0 0 680 520" role="img">
-      <title>Agent Sentinel core workflow diagram</title>
+      <title>LAITO core workflow diagram</title>
       <desc>
-        Landscape flowchart showing the Agent Sentinel pipeline from source file
+        Landscape flowchart showing the LAITO pipeline from source file
         through inspection, testing, improvement, and final audit report.
       </desc>
       <defs>

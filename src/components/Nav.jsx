@@ -5,7 +5,7 @@ export default function Nav() {
     <nav>
       <a href="#" className="logo">
         <span className="logo-bracket">[</span>
-        Agent Sentinel
+        LAITO
         <span className="logo-bracket">]</span>
       </a>
 
